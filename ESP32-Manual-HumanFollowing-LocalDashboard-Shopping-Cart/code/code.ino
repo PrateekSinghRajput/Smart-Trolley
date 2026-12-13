@@ -11,12 +11,12 @@
 // --- PIN DEFINITIONS ---
 #define SS_PIN         2
 #define RST_PIN        15
-#define ADD_REMOVE_PIN 12
-#define BUZZER_PIN     33
+#define ADD_REMOVE_PIN 33
+#define BUZZER_PIN     4
 
 // WiFi Status LED Pins
 #define GREEN_LED_PIN  5
-#define RED_LED_PIN    4
+#define RED_LED_PIN    12
 
 // Ultrasonic Sensor Pins (HC-SR04)
 #define TRIG_PIN       17
